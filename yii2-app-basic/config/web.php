@@ -47,7 +47,8 @@ $config = [
             'showScriptName' => false,
             'rules' => [
               'home' => 'site/index',
-              'about' => 'site/about'
+              'about' => 'site/about',
+              'contact' => 'site/contact'
             ],
         ],
     
