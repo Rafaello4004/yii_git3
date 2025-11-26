@@ -46,7 +46,8 @@ $config = [
             'enablePrettyUrl' => true,
             'showScriptName' => false,
             'rules' => [
-              'home' => 'site/index'
+              'home' => 'site/index',
+              'about' => 'site/about'
             ],
         ],
     
