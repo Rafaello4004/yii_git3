@@ -48,7 +48,8 @@ $config = [
             'rules' => [
               'home' => 'site/index',
               'about' => 'site/about',
-              'contact' => 'site/contact'
+              'contact' => 'site/contact',
+              'login' => 'site/login'
             ],
         ],
     
